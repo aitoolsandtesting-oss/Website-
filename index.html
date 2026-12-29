@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UDAYA DOM — Class 11 Technical Education Student Portfolio & Java Labs</title>
+  <meta name="description" content="Official student portfolio of Udaya Dom, Class 11 Technical Education student specializing in C Programming, Java, HTML, CSS, and Operating Systems." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand">
+        <span class="brand-logo">UD</span>
+        <span class="brand-text">
+          <span class="brand-name">UDAYA DOM</span>
+          <span class="brand-sub">Class 11 Technical</span>
+        </span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary Navigation">
+        <a href="#profile">Profile</a>
+        <a href="#skills">Skills</a>
+        <a href="#journey">Journey</a>
+        <a href="#collaboration">Collaboration</a>
+        <a href="#labs">Labs</a>
+        <a href="#qa">Java Q&amp;A</a>
+        <a href="#schedule">Schedule</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#qa" class="btn btn-primary btn-sm hide-mobile">Java Labs Q&amp;A</a>
+        <button id="menuBtn" class="menu-btn" type="button" aria-label="Toggle menu" aria-expanded="false">MENU</button>
+      </div>
+    </div>
+
+    <nav id="mobileMenu" class="nav-mobile" aria-label="Mobile Navigation">
+      <a href="#profile" class="mobile-link">Personal Profile</a>
+      <a href="#education" class="mobile-link">Education</a>
+      <a href="#skills" class="mobile-link">Technical Skills</a>
+      <a href="#interests" class="mobile-link">Interests</a>
+      <a href="#journey" class="mobile-link">Learning Journey</a>
+      <a href="#collaboration" class="mobile-link">Collaborative Work</a>
+      <a href="#labs" class="mobile-link">Laboratory Work</a>
+      <a href="#qa" class="mobile-link mobile-cta">Java Labs Q&amp;A</a>
+      <a href="#schedule" class="mobile-link">Lab Schedule</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero section-border">
+      <div class="container hero-grid">
+        <div class="hero-content reveal visible">
+          <span class="pill-badge">
+            <span class="pill-dot"></span>
+            Technical Education · Grade 11
+          </span>
+
+          <h1 class="hero-title">Hi, I'm <span class="text-accent">UDAYA DOM</span></h1>
+          <p class="hero-subtitle">Class 11 Technical Education Student</p>
+          <p class="hero-desc">I am a Class 11 Technical Education student interested in programming, Java, C programming, HTML, CSS, and learning new technologies. I enjoy exploring new concepts and improving my practical programming skills through laboratory projects.</p>
+
+          <div class="hero-actions">
+            <a href="#labs" class="btn btn-primary">View Labs &rarr;</a>
+            <a href="#qa" class="btn btn-secondary">Java Lab Q&amp;A</a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-box"><strong>Class 11</strong><span>Current Level</span></div>
+            <div class="stat-box"><strong class="text-accent">Roll 19</strong><span>Student ID</span></div>
+            <div class="stat-box"><strong>4 Years</strong><span>Duration</span></div>
+          </div>
+        </div>
+
+        <aside class="profile-card reveal visible">
+          <div class="profile-card-head">
+            <div class="profile-avatar">UD</div>
+            <div>
+              <h2>UDAYA DOM</h2>
+              <p>Roll No. 19 · Technical Education</p>
+            </div>
+          </div>
+
+          <div class="code-preview">
+            <pre><code><span class="code-comment">// StudentProfile.java</span>
+<span class="code-key">public class</span> StudentProfile {
+  String name = "UDAYA DOM";
+  <span class="code-key">int</span> classLevel = 11;
+  <span class="code-key">int</span> rollNo = 19;
+  String stream = "Technical Education";
+  String duration = "4 Years";
+}</code></pre>
+          </div>
+
+          <dl class="profile-meta">
+            <div><dt>Education</dt><dd>Grade 9–12</dd></div>
+            <div><dt>Current Level</dt><dd>Class 11</dd></div>
+            <div><dt>Core Focus</dt><dd class="text-accent">Java · C · HTML · CSS</dd></div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <section id="profile" class="section section-alt section-border">
+      <div class="container reveal">
+        <div class="section-head">
+          <span class="section-tag">Student Identity</span>
+          <h2>PERSONAL PROFILE</h2>
+          <p>Official academic details for Udaya Dom.</p>
+        </div>
+
+        <div class="grid grid-3 max-w-5xl">
+          <div class="card"><span class="label">Name</span><strong class="value">UDAYA DOM</strong></div>
+          <div class="card"><span class="label">Class</span><strong class="value">11</strong></div>
+          <div class="card"><span class="label">Roll No.</span><strong class="value text-accent">19</strong></div>
+          <div class="card"><span class="label">Stream</span><strong class="value">Technical Education</strong></div>
+          <div class="card"><span class="label">Duration</span><strong class="value">4 Years</strong></div>
+          <div class="card"><span class="label">Education</span><strong class="value">Grade 9–12</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="education" class="section section-border">
+      <div class="container reveal">
+        <div class="section-head">
+          <span class="section-tag">Academic Track</span>
+          <h2>EDUCATION</h2>
+        </div>
+
+        <div class="card edu-card max-w-3xl">
+          <div class="edu-top">
+            <div>
+              <h3>Technical Education · Grade 9–12</h3>
+              <p class="muted">Secondary Technical Curriculum &amp; Practical Labs</p>
+            </div>
+            <span class="status-pill status-pink">Current level: Class 11</span>
+          </div>
+          <p class="edu-body">Technical Education duration: <strong>4 Years</strong>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section section-alt section-border">
+      <div class="container reveal">
+        <div class="section-head">
+          <span class="section-tag">Competency Matrix</span>
+          <h2>TECHNICAL SKILLS</h2>
+          <p>Proficiency levels across core programming and technical subjects.</p>
+        </div>
+
+        <div id="skillsBars" class="grid grid-2 max-w-5xl mb-16"></div>
+
+        <h3 class="sub-heading">Skill Cards</h3>
+        <div id="skillsCards" class="grid grid-3 max-w-5xl"></div>
+      </div>
+    </section>
+
+    <section id="interests" class="section section-border">
+      <div class="container reveal">
+        <div class="card interests-box max-w-5xl">
+          <span class="section-tag">Areas of Focus</span>
+          <h2 class="mt-4">INTERESTS</h2>
+          <div class="tag-list">
+            <span class="tag">Programming</span>
+            <span class="tag">Java</span>
+            <span class="tag">C Programming</span>
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">Learning New Books</span>
+            <span class="tag">Learning New Technologies</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="journey" class="section section-alt section-border">
+      <div class="container reveal">
+        <div class="section-head">
+          <span class="section-tag">Academic Roadmap</span>
+          <h2>LEARNING JOURNEY</h2>
+        </div>
+
+        <div class="grid grid-2 max-w-6xl">
+          <article class="card journey-card">
+            <div class="journey-head"><h3>GRADE 9</h3><span class="muted small">Foundation</span></div>
+            <ul class="bullet-list">
+              <li>Introduction to Technical Education</li>
+              <li>Basic computer knowledge</li>
+              <li>Introduction to programming concepts</li>
+              <li>Basic problem-solving skills</li>
+              <li>Understanding algorithms and logical thinking</li>
+            </ul>
+          </article>
+
+          <article class="card journey-card">
+            <div class="journey-head"><h3>GRADE 10</h3><span class="muted small">Core Syntax</span></div>
+            <ul class="bullet-list">
+              <li>Stronger programming fundamentals</li>
+              <li>C Programming</li>
+              <li>Basic HTML and CSS</li>
+              <li>Practical laboratory exercises</li>
+              <li>Understanding variables, operators, conditions and loops</li>
+              <li>Developing logical problem-solving skills</li>
+            </ul>
+          </article>
+
+          <article class="card journey-card journey-current">
+            <div class="journey-head">
+              <h3>GRADE 11</h3>
+              <span class="badge-glow">CURRENTLY STUDYING — CLASS 11</span>
+            </div>
+            <ul class="bullet-list">
+              <li>Java Programming</li>
+              <li>Object-Oriented Programming fundamentals</li>
+              <li>Classes and objects</li>
+              <li>Java input/output</li>
+              <li>Mathematical and practical programming problems</li>
+              <li>HTML and CSS</li>
+              <li>Building programming laboratory projects</li>
+              <li>Improving programming logic and coding skills</li>
+            </ul>
+          </article>
+
+          <article class="card journey-card">
+            <div class="journey-head"><h3>GRADE 12</h3><span class="muted small">Advanced Projects</span></div>
+            <ul class="bullet-list">
+              <li>Advanced programming concepts</li>
+              <li>More advanced Java and programming projects</li>
+              <li>Advanced HTML and CSS</li>
+              <li>Practical technical projects</li>
+              <li>Project development and documentation</li>
+              <li>Preparation for higher technical education</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="collaboration" class="section section-border">
+      <div class="container reveal">
+        <div class="section-head">
+          <span class="section-tag">Teamwork</span>
+          <h2>COLLABORATIVE WORK</h2>
+        </div>
+
+        <div class="grid grid-3 max-w-6xl">
+          <div class="card"><h3 class="card-title">Team-based programming activities</h3><p class="card-desc">Working with classmates to design algorithms, write code, and debug lab programs together.</p></div>
+          <div class="card"><h3 class="card-title">Sharing programming knowledge</h3><p class="card-desc">Explaining syntax, program flow, and practical solutions clearly with peers.</p></div>
+          <div class="card"><h3 class="card-title">Helping with technical projects</h3><p class="card-desc">Supporting group lab assignments, testing outputs, and organizing project documentation.</p></div>
+          <div class="card"><h3 class="card-title">Learning through collaboration</h3><p class="card-desc">Participating in study discussions and exploring new coding concepts as a team.</p></div>
+          <div class="card"><h3 class="card-title">Improving problem-solving together</h3><p class="card-desc">Breaking down complex programming exercises step-by-step with fellow students.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="labs" class="section section-alt section-border">
+      <div class="container reveal">
+        <div class="section-head">
+          <span class="section-tag">Java Notes &amp; Lab Reports</span>
+          <h2>LABORATORY WORK</h2>
+          <p>Select a laboratory module to view questions, Java source code, explanations, and outputs.</p>
+        </div>
+
+        <div id="labCardsGrid" class="grid grid-3 max-w-6xl mb-12"></div>
+
+        <div class="card tools-box max-w-4xl">
+          <h3>Lab Tools — Java Q&amp;A Archive</h3>
+          <p class="muted">Access complete Java laboratory questions and answers with search, lab filters, expandable solutions, and one-click code copy.</p>
+          <a href="#qa" class="btn btn-primary" onclick="filterLab('all')">Open All Lab Questions</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="qa" class="section section-border">
+      <div class="container max-w-5xl reveal">
+        <div class="section-head">
+          <span class="section-tag">Java Lab Archive</span>
+          <h2>JAVA LAB QUESTIONS &amp; ANSWERS</h2>
+          <p>Organized into LAB 1 through LAB 6 with copyable Java code, simple explanations, and expected outputs.</p>
+        </div>
+
+        <div class="qa-controls">
+          <input id="qaSearch" class="qa-search" type="search" placeholder="Search questions, keywords, or Java code..." />
+          <div id="qaFilterTabs" class="qa-tabs"></div>
+          <p class="qa-note">Note: Additional or unreadable questions from screenshots are marked for future updates.</p>
+        </div>
+
+        <div id="qaList" class="qa-list"></div>
+      </div>
+    </section>
+
+    <section id="schedule" class="section section-alt">
+      <div class="container max-w-4xl reveal">
+        <div class="section-head">
+          <span class="section-tag">Deadlines</span>
+          <h2>LAB REPORT SUBMISSION SCHEDULE</h2>
+        </div>
+
+        <div class="table-wrap">
+          <table class="schedule-table">
+            <thead>
+              <tr><th>Lab</th><th>Submission Date</th><th>Status</th></tr>
+            </thead>
+            <tbody id="scheduleBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3 class="footer-brand">UDAYA DOM</h3>
+          <p class="footer-role">Technical Student | Class 11</p>
+          <p class="footer-desc">Technical Student Portfolio &amp; Java Laboratory Reference.</p>
+        </div>
+        <div class="footer-contact">
+          <h4>Contact Information</h4>
+          <p>Email: <a href="mailto:udayadom.tech@example.com">udayadom.tech@example.com</a></p>
+          <p>Phone: <a href="tel:+9779800000019">+977 9800000019</a></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>Copyright © 2026 UDAYA DOM</p>
+        <p>Technical Student Portfolio</p>
+      </div>
+    </div>
+  </footer>
+
+  <div id="copyToast" class="toast" role="status" aria-live="polite">Copied Successfully!</div>
+  <script src="script.js"></script>
+</body>
+</html>
